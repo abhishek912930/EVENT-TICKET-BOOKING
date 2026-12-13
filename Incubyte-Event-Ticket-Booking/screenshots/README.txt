@@ -1,0 +1,1 @@
+Save genuine screenshots of your running frontend and API/test results here before submission. Do not use mock screenshots.
